@@ -1,6 +1,6 @@
 # 圣诞桌面 🎄
 
-[查看英文版](README.en.md)
+[View the English edition](README.en.md)
 
 圣诞桌面是一款 macOS 桌面整理工具。可以将文件和文件夹拖到圣诞树上，双击挂件打开原件。
 
