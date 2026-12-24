@@ -1,6 +1,6 @@
 # Christmas Desktop 🎄
 
-[View the Chinese edition](README.md)
+[查看中文版](README.md)
 
 Christmas Desktop is a desktop organizer for macOS. Drag files and folders onto a Christmas tree and double-click an ornament to open the original item.
 
